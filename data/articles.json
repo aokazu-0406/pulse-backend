@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-02T15:00:21.852594+00:00",
+  "updated_at": "2026-12-03T19:26:59.433655+00:00",
   "articles": [
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Android 17 QPR2 is live in AOS",
+      "f1": "Transparent access to platform code empowers developers, device makers, and the ",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp"
+    },
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Vulkan: The Essential Standard",
+      "f1": "Vulkan is not just a replacement for older APIs; it is a fundamental shift in ho",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming"
+    },
     {
       "genre": "android",
       "emoji": "📰",
@@ -27,24 +45,6 @@
       "f2": "",
       "source": "Android Developers' Blog",
       "link": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "What's new in the Jetpack Comp",
-      "f1": "The Jetpack Compose November ‘26 release is stable! This release brings version ",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "Ship smarter keep rules: How l",
-      "f1": "As Android app and library developers, we all strive for the same goal: performa",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization"
     }
   ]
 }
