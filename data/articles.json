@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-04T20:39:14.934471+00:00",
+  "updated_at": "2026-12-05T02:50:35.723329+00:00",
   "articles": [
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "The first beta of Android 18",
+      "f1": "Today we're releasing the first beta of Android 18, continuing our work to build",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+    },
     {
       "genre": "android",
       "emoji": "📰",
@@ -36,15 +45,6 @@
       "f2": "",
       "source": "Android Developers' Blog",
       "link": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "Elevating games: New large scr",
-      "f1": "To give these experiences to players and ensure your games shine across every sc",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play"
     }
   ]
 }
