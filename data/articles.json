@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-08T18:02:09.498497+00:00",
+  "updated_at": "2026-12-09T05:28:18.769384+00:00",
   "articles": [
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Fast, trusted calibrated on-de",
+      "f1": "Today, we're launching the ML Kit Decisions API (Alpha). Built on Gemini Nano 4 ",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api"
+    },
     {
       "genre": "android",
       "emoji": "📰",
@@ -36,15 +45,6 @@
       "f2": "",
       "source": "Android Developers' Blog",
       "link": "https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "Expanding Android developer ve",
-      "f1": "After over a year of joint preparation with industry leaders, regional partners,",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/android-developer-verification-2027"
     }
   ]
 }
