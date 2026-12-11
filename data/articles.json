@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10T09:21:44.401776+00:00",
+  "updated_at": "2026-12-11T05:42:53.517856+00:00",
   "articles": [
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Start building audio experienc",
+      "f1": "Android XR unlocks an exciting way to build helpful audio experiences using the ",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today"
+    },
     {
       "genre": "android",
       "emoji": "📰",
@@ -36,15 +45,6 @@
       "f2": "",
       "source": "Android Developers' Blog",
       "link": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "The first beta of Android 18",
-      "f1": "Today we're releasing the first beta of Android 18, continuing our work to build",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
     }
   ]
 }
