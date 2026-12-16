@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-15T11:56:28.147931+00:00",
+  "updated_at": "2026-12-16T05:51:35.548889+00:00",
   "articles": [
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Compose Previews, Crashlytics ",
+      "f1": "Today, we're sharing the latest updates to Android CLI.",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"
+    },
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Catching Jetpack Compose perfo",
+      "f1": "On a modern 120 Hz Android phone, your app gets roughly 8.3 milliseconds to prod",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent"
+    },
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Introducing the Refreshed Andr",
+      "f1": "Today, we are thrilled to announce the release of the refreshed AndroidX Biometr",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android"
+    },
     {
       "genre": "android",
       "emoji": "📰",
@@ -18,33 +45,6 @@
       "f2": "",
       "source": "Android Developers' Blog",
       "link": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "Opinionated Build Guidance for",
-      "f1": "Over the years, we have heard from many development teams that one of their bigg",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "Fast, trusted calibrated on-de",
-      "f1": "Today, we're launching the ML Kit Decisions API (Alpha). Built on Gemini Nano 4 ",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "How Porter cut user-perceived ",
-      "f1": "Before ProfilingManager, identifying subtle memory leaks caused by third-party f",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager"
     }
   ]
 }
