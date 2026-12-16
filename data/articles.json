@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-16T16:59:35.090388+00:00",
+  "updated_at": "2026-12-16T23:55:48.203630+00:00",
   "articles": [
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Notes from Google Play 2026: B",
+      "f1": "Thank you for making 2026 our best year yet. Together, we continued to deliver d",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/notes-from-google-play-2026"
+    },
     {
       "genre": "android",
       "emoji": "📰",
@@ -36,15 +45,6 @@
       "f2": "",
       "source": "Android Developers' Blog",
       "link": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "Migrate your Views UI to Jetpa",
-      "f1": "Jetpack Compose is how Android UI gets built today. More than 72% of the top 1,0",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose"
     }
   ]
 }
