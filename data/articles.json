@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-17T19:38:25.166883+00:00",
+  "updated_at": "2026-12-18T00:22:21.658231+00:00",
   "articles": [
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Meet the developers shaping th",
+      "f1": "Google Play now features more than 200 differentiated Made for XR apps and games",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026"
+    },
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "How it works: time-based garba",
+      "f1": "Android is fundamentally changing the way garbage collection is triggered in app",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering"
+    },
     {
       "genre": "android",
       "emoji": "📰",
@@ -27,24 +45,6 @@
       "f2": "",
       "source": "Android Developers' Blog",
       "link": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "Introducing the Refreshed Andr",
-      "f1": "Today, we are thrilled to announce the release of the refreshed AndroidX Biometr",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "Start building audio experienc",
-      "f1": "Android XR unlocks an exciting way to build helpful audio experiences using the ",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today"
     }
   ]
 }
