@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:31:13.796832+00:00",
+  "updated_at": "2026-12-23T20:32:25.762304+00:00",
   "articles": [
     {
       "genre": "android",
@@ -31,20 +31,20 @@
     {
       "genre": "android",
       "emoji": "📰",
-      "kw": "Compose Previews, Crashlytics ",
-      "f1": "Today, we're sharing the latest updates to Android CLI.",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
       "kw": "Catching Jetpack Compose perfo",
       "f1": "On a modern 120 Hz Android phone, your app gets roughly 8.3 milliseconds to prod",
       "f2": "",
       "source": "Android Developers' Blog",
       "link": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent"
+    },
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Compose Previews, Crashlytics ",
+      "f1": "Today, we're sharing the latest updates to Android CLI.",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"
     }
   ]
 }
