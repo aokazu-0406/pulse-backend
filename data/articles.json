@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-29T17:04:43.826964+00:00",
+  "updated_at": "2026-12-29T23:23:23.482392+00:00",
   "articles": [
+    {
+      "genre": "android",
+      "emoji": "📰",
+      "kw": "Securing Android's network con",
+      "f1": "We are upgrading Android’s network stack to be quantum-resistant to help protect",
+      "f2": "",
+      "source": "Android Developers' Blog",
+      "link": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+    },
     {
       "genre": "android",
       "emoji": "📰",
@@ -36,15 +45,6 @@
       "f2": "",
       "source": "Android Developers' Blog",
       "link": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent"
-    },
-    {
-      "genre": "android",
-      "emoji": "📰",
-      "kw": "Compose Previews, Crashlytics ",
-      "f1": "Today, we're sharing the latest updates to Android CLI.",
-      "f2": "",
-      "source": "Android Developers' Blog",
-      "link": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling"
     }
   ]
 }
